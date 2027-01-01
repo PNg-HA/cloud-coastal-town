@@ -7,6 +7,10 @@ coastal region linked across rivers.
 > Unofficial learning game. Not affiliated with, endorsed or sponsored by Amazon Web Services or
 > HashiCorp. All costs in the game are simulated, not AWS prices.
 
+## Trailer (2 minutes)
+
+https://github.com/PNg-HA/cloud-coastal-town/releases/download/v0.6.0/CloudCoastalTown-trailer.mp4
+
 ![Town](screenshots/01-town.jpg)
 
 ## What you do
