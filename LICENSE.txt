@@ -1,0 +1,30 @@
+Cloud Coastal Town
+Copyright (c) 2026 the author. All rights reserved.
+
+LICENSE FOR THE GAME (free, non-commercial)
+
+You may, free of charge:
+  - download, install and play this game;
+  - share the unmodified game files with others, for free, with this license included;
+  - use it to learn or to teach, including in classes, study groups and workshops that do not charge for the game itself;
+  - show it in videos, streams, screenshots and blog posts, with credit to "Cloud Coastal Town".
+
+You may NOT, without written permission from the author:
+  - sell the game, charge for access to it, or bundle it in anything that is sold;
+  - use it, its art, its code or its content in a commercial product or service;
+  - modify, decompile, disassemble, reverse engineer or extract its code, art, text or other content,
+    except where the law of your country expressly allows it despite this limitation;
+  - publish modified versions, or remove this license, credits or notices;
+  - claim the game or any part of it as your own.
+
+The source code is not published and is not licensed under this license.
+Third-party components keep their own licenses; see THIRD-PARTY-NOTICES.txt.
+
+THE GAME IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. THE AUTHOR IS NOT LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY ARISING FROM ITS USE.
+
+This is an unofficial learning game. It is not affiliated with, endorsed or sponsored by Amazon Web Services or
+HashiCorp. AWS and the AWS service names are trademarks of Amazon.com, Inc. or its affiliates; Terraform is a
+trademark of HashiCorp, Inc. All costs shown in the game are simulated and are not AWS prices.
+
+For permission requests: contact the author.
